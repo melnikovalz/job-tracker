@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/job-tracker/static/css/main.156816a2.css",
+    "main.js": "/job-tracker/static/js/main.22788b0d.js",
+    "index.html": "/job-tracker/index.html",
+    "main.156816a2.css.map": "/job-tracker/static/css/main.156816a2.css.map",
+    "main.22788b0d.js.map": "/job-tracker/static/js/main.22788b0d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.156816a2.css",
+    "static/js/main.22788b0d.js"
+  ]
+}
